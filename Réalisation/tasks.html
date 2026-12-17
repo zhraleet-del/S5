@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tasks | Study Planner</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/tasks.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo"><span class="logo-star">✦</span> Study Planner</a>
+      <nav class="nav">
+        <a href="index-tamplate.php">Dashboard</a>
+        <a href="tasks.html" class="active">Tasks</a>
+        <a href="calendar.html">Calendar</a>
+        <a href="notes.html">Notes</a>
+        <a href="settings.html">Settings</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="page-title">
+      <p class="eyebrow">Your study space</p>
+      <h1>My Tasks</h1>
+    </section>
+
+    <!-- ADD A NEW TASK -->
+    <section class="card">
+      <div class="tasks-head">
+        <div>
+          <p class="eyebrow">Plan your work</p>
+          <h2>Add a new task</h2>
+        </div>
+        <span class="plus">+</span>
+      </div>
+
+      <div class="grid">
+        <div>
+          <p class="muted">Task title</p>
+          <div class="box">Example: Revise HTML</div>
+        </div>
+        <div>
+          <p class="muted">Subject</p>
+          <div class="box">Example: Web development</div>
+        </div>
+        <div>
+          <p class="muted">Chapter</p>
+          <div class="box">Example: PHP functions</div>
+        </div>
+        <div>
+          <p class="muted">Teacher</p>
+          <div class="box">Teacher name</div>
+        </div>
+        <div>
+          <p class="muted">Priority</p>
+          <div class="box">Medium ▾</div>
+        </div>
+        <div>
+          <p class="muted">Deadline</p>
+          <div class="box">jj/mm/aaaa</div>
+        </div>
+      </div>
+
+      <a href="#" class="main-btn">+ Add task</a>
+    </section>
+
+    <!-- FILTERS -->
+    <section class="card">
+      <div class="tasks-head">
+        <div>
+          <p class="eyebrow">Find what you need</p>
+          <h2>Filter your tasks</h2>
+        </div>
+        <span class="pill">4 / 4 tasks</span>
+      </div>
+
+      <div class="grid filters">
+        <div>
+          <p class="muted">Search by title</p>
+          <div class="box">Search a task...</div>
+        </div>
+        <div>
+          <p class="muted">Subject</p>
+          <div class="box">All subjects ▾</div>
+        </div>
+        <div>
+          <p class="muted">Priority</p>
+          <div class="box">All priorities ▾</div>
+        </div>
+        <div>
+          <p class="muted">Status</p>
+          <div class="box">All statuses ▾</div>
+        </div>
+      </div>
+
+      <a href="#" class="main-btn">Apply filters</a>
+      <a href="tasks.html" class="muted">Reset</a>
+    </section>
+
+    <!-- ALL TASKS -->
+    <section class="card">
+      <div class="tasks-head">
+        <h2>All tasks</h2>
+        <p class="muted">4 results</p>
+      </div>
+
+      <ul>
+        <li class="task">
+          <div>
+            <h3>Revise HTML</h3>
+            <p>Web Development · HTML basics</p>
+            <p class="muted">Teacher: Teacher name · Deadline: 2026-12-20</p>
+            <p class="muted">Priority: Medium</p>
+          </div>
+          <div>
+            <span class="status todo">To do</span>
+            <a href="#" class="see-all">Complete</a>
+            <a href="#" class="red">Delete</a>
+          </div>
+        </li>
+
+        <li class="task">
+          <div>
+            <h3>Practise PHP functions</h3>
+            <p>PHP · Functions</p>
+            <p class="muted">Teacher: Teacher name · Deadline: 2026-12-22</p>
+            <p class="muted">Priority: High</p>
+          </div>
+          <div>
+            <span class="status done">Completed</span>
+            <a href="#" class="see-all">Reopen</a>
+            <a href="#" class="red">Delete</a>
+          </div>
+        </li>
+
+        <li class="task">
+          <div>
+            <h3>Prepare CSS exercise</h3>
+            <p>Web Development · Flexbox</p>
+            <p class="muted">Teacher: Teacher name · Deadline: 2026-12-26</p>
+            <p class="muted">Priority: Low</p>
+          </div>
+          <div>
+            <span class="status todo">To do</span>
+            <a href="#" class="see-all">Complete</a>
+            <a href="#" class="red">Delete</a>
+          </div>
+        </li>
+
+        <li class="task">
+          <div>
+            <h3>uydugaz</h3>
+            <p>Web Development · Flexbox</p>
+            <p class="muted">Teacher: Teacher name · Deadline: 2026-12-12</p>
+            <p class="muted">Priority: Medium</p>
+          </div>
+          <div>
+            <span class="status late">Overdue</span>
+            <a href="#" class="see-all">Complete</a>
+            <a href="#" class="red">Delete</a>
+          </div>
+        </li>
+      </ul>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© 2026 Study Planner</div>
+  </footer>
+
+</body>
+</html>

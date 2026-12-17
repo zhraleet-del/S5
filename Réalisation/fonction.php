@@ -1,10 +1,10 @@
 <?php
 /**
- * Summary of get_projets
+ * Summary of get_tasks
  * @return array
  */
 function get_tasks(){
-    $fichier =__DIR__.'/data/tasks.json';
+    $fichier =__DIR__.'/data/index.json';
     if(!file_exists($fichier)){
         return[];
     }
