@@ -262,16 +262,21 @@ h1 {
 .todo {
   background: #fdecd2;
   color: #b5761a;
+  width: 20%;
 }
 
 .done {
   background: #e3f5ea;
   color: #2e7d4f;
+   width: 20%;
+   
 }
 
 .late {
   background: #fde4e4;
   color: #b83a3a;
+   width: 20%;
+
 }
 
 /* ===== Footer ===== */
